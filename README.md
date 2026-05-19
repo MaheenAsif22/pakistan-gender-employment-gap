@@ -15,7 +15,7 @@ Statistics (PBS).
 ![Literacy](Literacy.png)
 
 ### Labour Force
-![Labour Force](Labour-Force.png)
+![Labour Force](<Labour Force.png>)
 ---
 
 ## 📌 Key Insights
