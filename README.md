@@ -9,13 +9,13 @@ Statistics (PBS).
 ## 🖼️ Dashboard Preview
 
 ### Overview
-![Main](Main.png)
+![Main](Main.PNG)
 
 ### Literacy
-![Literacy](Literacy.png)
+![Literacy](Literacy.PNG)
 
 ### Labour Force
-![Labour Force](<Labour Force.png>)
+![Labour Force](<Labour Force.PNG>)
 ---
 
 ## 📌 Key Insights
